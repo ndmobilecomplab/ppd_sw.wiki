@@ -1,8 +1,11 @@
 __PREDATOR PROTECTION DEVICE (Gen 2): MANUAL__
+
 Josh Siva, University of Notre Dame
+
 September 2016
 
 _Use:_
+
 Overview- The purpose of this device is to prevent predation of livestock
 located in bomas by scaring away predators. This prevents retaliation killings
 of the predators by the farmers who are dependent upon their livestock and
